@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Santiago Bongiorno - Desarrollador Web especializado en PHP y MySQL">
-    <title>Santiago Bongiorno - Desarrollador Web</title>
+    <meta name="description" content="Portfolio de Santiago Bongiorno - Desarrollador Web Fullstack">
+    <title>Santiago Bongiorno - Desarrollador Web Fullstack</title>
     <link rel="icon" type="image/png" href="img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,7 +55,7 @@
                     Santiago <span class="gradient-text">Bongiorno</span>
                 </h1>
                 <p class="hero-description">
-                    Desarrollador web especializado en PHP y MySQL. 
+                    Desarrollador web fullstack.
                     Estudiante de Tecnicatura en Programación (UTN).
                 </p>
                 <div class="hero-social">
@@ -86,6 +86,36 @@
                 <!-- Proyecto 1 -->
                 <article class="project-card">
                     <div class="project-image">
+                        <img src="img/residencias.png" alt="Gestión de Residencias y Fellowships" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="https://gestion-residencias.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver proyecto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                    <polyline points="15 3 21 3 21 9"/>
+                                    <line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Angular</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <h3 class="project-title">Gestión de Residencias y Fellowships</h3>
+                        <p class="project-description">
+                            Sistema web para un departamento de docencia hospitalaria: registro de procedimientos,
+                            evaluaciones, privilegios y constancias de residentes, con perfiles de residente, docente
+                            y administración. Demo con datos ficticios.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Proyecto 2 -->
+                <article class="project-card">
+                    <div class="project-image">
                         <img src="img/incendios.png" alt="Monitoreo de Incendios en la Patagonia" loading="lazy">
                         <div class="project-overlay">
                             <a href="https://incendios-patagonia-three.vercel.app/" target="_blank" class="project-link" aria-label="Ver proyecto">
@@ -100,9 +130,9 @@
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Python</span>
-                            <span class="tag">Flask</span>
-                            <span class="tag">API</span>
-                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">pandas</span>
+                            <span class="tag">Plotly</span>
+                            <span class="tag">Folium</span>
                         </div>
                         <h3 class="project-title">Monitoreo de Incendios en la Patagonia</h3>
                         <p class="project-description">
@@ -112,7 +142,7 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 2 -->
+                <!-- Proyecto 3 -->
                 <article class="project-card">
                     <div class="project-image">
                         <img src="img/UE.png" alt="Plataforma de Gestión Universitaria" loading="lazy">
@@ -139,32 +169,6 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 3 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="img/mascota-microchip.png" alt="Sistema de Trazabilidad Veterinaria" loading="lazy">
-                        <div class="project-overlay">
-                            <a href="https://github.com/sbongi22/TPI_ProgII" target="_blank" class="project-link" aria-label="Ver código en GitHub">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                                    <polyline points="15 3 21 3 21 9"/>
-                                    <line x1="10" y1="14" x2="21" y2="3"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Java</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                        <h3 class="project-title">Sistema de Trazabilidad Veterinaria</h3>
-                        <p class="project-description">
-                            Aplicación CRUD para registro y seguimiento de mascotas mediante tecnología 
-                            de microchip con gestión completa de base de datos.
-                        </p>
-                    </div>
-                </article>
             </div>
         </div>
     </section>
@@ -185,8 +189,8 @@
                         con experiencia práctica en soporte de sistemas y gestión de bases de datos.
                     </p>
                     <p class="about-text">
-                        Mi enfoque se centra en el <strong>desarrollo backend</strong> con PHP y MySQL, 
-                        aunque también tengo experiencia en Java, Python y Oracle SQL. Me apasiona el 
+                        Me enfoco en el <strong>desarrollo fullstack</strong> con TypeScript, Angular y Node.js
+                        sobre PostgreSQL, y también tengo experiencia en Python, Java y PHP. Me apasiona el
                         análisis de procesos y la optimización de sistemas.
                     </p>
                     <p class="about-text">
@@ -200,11 +204,19 @@
                     <div class="skills-grid">
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
-                            <span class="skill-name">PHP</span>
+                            <span class="skill-name">TypeScript</span>
                         </div>
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
-                            <span class="skill-name">Typescript</span>
+                            <span class="skill-name">Angular</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">◆</span>
+                            <span class="skill-name">Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">◆</span>
+                            <span class="skill-name">PostgreSQL</span>
                         </div>
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
@@ -216,11 +228,11 @@
                         </div>
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
-                            <span class="skill-name">MySQL</span>
+                            <span class="skill-name">PHP</span>
                         </div>
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
-                            <span class="skill-name">PostgreSQL</span>
+                            <span class="skill-name">MySQL</span>
                         </div>
                         <div class="skill-item">
                             <span class="skill-icon">◆</span>
